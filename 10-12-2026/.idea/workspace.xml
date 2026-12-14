@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b9da0dbd-2098-48bc-b9d4-2cae85985ec0" name="Changes" comment="Fourth Project" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "effilovac"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/effilovac/AlgebraExercise.git",
+    "accountId": "3b22fa31-cb33-4d8d-8d0e-dac84e1bc1db"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0005856937481168" />
+      <entry key="MS500" value="1.297038258211979" />
+      <entry key="S2" value="2.493513298961835" />
+      <entry key="S5" value="3.240677078867269" />
+      <entry key="S10" value="3.5869110519478147" />
+      <entry key="S30" value="3.8541251722204386" />
+      <entry key="S60" value="3.943811587988124" />
+      <entry key="M2" value="4.365610324807996" />
+      <entry key="M5" value="9.294296584203217" />
+      <entry key="M10" value="21.681330209849367" />
+      <entry key="M15" value="33.97318458908752" />
+      <entry key="M30" value="66.01300584648338" />
+      <entry key="H1" value="111.3367595699541" />
+      <entry key="H2" value="157.74008598647936" />
+      <entry key="H4" value="193.01910040612967" />
+      <entry key="D1" value="231.91151186547248" />
+      <entry key="W1" value="239.67161530761257" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.1757110043863244E-104" />
+      <entry key="S5" value="4.449304958595462E-42" />
+      <entry key="S10" value="2.1093377458817408E-21" />
+      <entry key="S30" value="1.2926268718771538E-7" />
+      <entry key="S60" value="4.3225366845100024E-4" />
+      <entry key="M2" value="0.046082796515400294" />
+      <entry key="M5" value="1.516249084787393" />
+      <entry key="M10" value="6.5420965705933565" />
+      <entry key="M15" value="11.53139648079657" />
+      <entry key="M30" value="21.98706526105682" />
+      <entry key="H1" value="32.91562705247565" />
+      <entry key="H2" value="42.57653820951892" />
+      <entry key="H4" value="49.59518115465302" />
+      <entry key="D1" value="57.223500352550126" />
+      <entry key="W1" value="58.74040129098959" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9400923944199745" />
+      <entry key="MS500" value="1.2823907130961496" />
+      <entry key="S2" value="2.4858927879889294" />
+      <entry key="S5" value="3.23637433962333" />
+      <entry key="S10" value="3.5844501522852203" />
+      <entry key="S30" value="3.8532226787992476" />
+      <entry key="S60" value="3.9435558033997" />
+      <entry key="M2" value="4.404357294736858" />
+      <entry key="M5" value="10.765145864134494" />
+      <entry key="M10" value="28.15083292079533" />
+      <entry key="M15" value="45.42751274512367" />
+      <entry key="M30" value="87.93363060982017" />
+      <entry key="H1" value="144.2054088416079" />
+      <entry key="H2" value="200.28739531963103" />
+      <entry key="H4" value="242.59767119204565" />
+      <entry key="D1" value="289.131893782077" />
+      <entry key="W1" value="298.4115613391713" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NI6VF4V0QtO2g3PKW0u3aQZco5" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
+    "Application.Java_Polja.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.Unos_Podataka.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "D:/Algebra Exercise (Java)/12-10-2026/src/Main.java"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.Unos_Podataka">
+    <configuration name="Java_Polja" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Java_Polja" />
+      <module name="12-10-2026" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="12-10-2026" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Unos_Podataka" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Unos_Podataka" />
+      <module name="12-10-2026" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Unos_Podataka" />
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.Java_Polja" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b9da0dbd-2098-48bc-b9d4-2cae85985ec0" name="Changes" comment="" />
+      <created>1796922257556</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796922257556</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Fourth Project" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fourth Project" />
+  </component>
+</project>
