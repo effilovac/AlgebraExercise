@@ -34,23 +34,23 @@ public class Main {
 
         long preostaloCenti = Math.round(iznos * 100);
 
-        int[] apoeniCenti = {
+        int[] Centi = {
                 50000, 20000, 10000, 5000, 2000, 1000, 500,
                 200, 100, 50, 20, 10, 5, 2, 1
         };
 
-        String[] naziviApoena = {
+        String[] Novčanice = {
                 "500", "200", "100", "50", "20", "10", "5",
                 "2", "1", "0.50", "0.20", "0.10", "0.05", "0.02", "0.01"
         };
 
         System.out.println("Morate uzvratiti: ");
 
-        for (int i = 0; i < apoeniCenti.length; i++) {
-            long komada = preostaloCenti / apoeniCenti[i];
+        for (int i = 0; i < Centi.length; i++) {
+            long komada = preostaloCenti / Centi[i];
             if (komada > 0) {
-                System.out.println(komada + " x " + naziviApoena[i]);
-                preostaloCenti %= apoeniCenti[i];
+                System.out.println(komada + " x " + Novčanice[i]);
+                preostaloCenti %= Centi[i];
             }
         }
 
