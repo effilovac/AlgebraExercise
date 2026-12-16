@@ -37,12 +37,12 @@ public class Regex_Primjer {
             } else {
                 rest++;
             }
-
+        }
             System.out.println("Slova: " + letters);
-            System.out.println("Brojev: " + digit);
-            System.out.println("Ostalo znakovi: " + rest);
+            System.out.println("Brojevi: " + digit);
+            System.out.println("Ostali znakovi: " + rest);
 
             sc.close();
         }
     }
-}
+
